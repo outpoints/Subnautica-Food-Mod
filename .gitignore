@@ -1,0 +1,37 @@
+**/bin/
+**/obj/
+dist/**/*.pdb
+.vs/
+.idea/
+*.user
+*.suo
+
+# Local AI/agent development metadata
+AGENTS.md
+.agents/
+.codex/
+.tools/
+
+# AI coding assistants
+CLAUDE.md
+.claude/
+.cursor/
+.cursorignore
+.cline/
+.clinerules
+.clinerules/
+.roo/
+.roomodes
+.continue/
+.aider*
+GEMINI.md
+.gemini/
+.junie/
+.junie-guidelines.md
+.amazonq/
+.windsurf/
+.windsurfrules
+
+# GitHub Copilot repository instructions
+.github/copilot-instructions.md
+.github/instructions/
